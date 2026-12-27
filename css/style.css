@@ -1059,10 +1059,10 @@ i.stat-icon {
     color: #281809;
 }
 
-/* ====================== MASONRY-СЕТКА ДЛЯ ПРОЕКТОВ =========================== */
+/* ====================== MASONRY-projets + zm-card =========================== */
 
 .projects-masonry {
-    column-count: 3;
+    column-count: 4;
     column-gap: 1.5rem;
 }
 
@@ -1085,10 +1085,10 @@ i.stat-icon {
 }
 
 .masonry-item .zm-card {
-    height: auto !important;
+    height: auto;
 }
 
-/* Переключатели и раскрытие текста */
+/* 5 line */
 .projet-toggle-checkbox,
 .read-more-checkbox {
     display: none;
@@ -1245,6 +1245,7 @@ i.stat-icon {
 }
 
 /* ========================================== */
+
 @media (max-width: 767.98px) {
     .carousel-slide {
     height: 240px;
@@ -1291,6 +1292,36 @@ i.stat-icon {
         -webkit-line-clamp: unset;
         overflow: visible;
     }
+
+    .projects-masonry {
+        column-count: 2;
+    }
+
+    /*max 5 line mobil*/
+
+    .zm-card-text-container {
+        display: -webkit-box;
+        -webkit-line-clamp: 5;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+    
+    /* En savoir plus + text */
+    .projet-toggle-checkbox:checked + .zm-card .zm-card-text-container {
+        display: block;
+        -webkit-line-clamp: unset;
+        overflow: visible;
+    }
+
+    /* "En savoir plus" = "Fermer" */
+    .projet-toggle-checkbox:checked + .zm-card .readmore-expand {
+        display: none;
+    }
+
+    .projet-toggle-checkbox:checked + .zm-card .readmore-collapse {
+        display: inline-block;
+        color: #d86b42;
+    }
 }
 
 /* ========================================== */
@@ -1304,6 +1335,10 @@ i.stat-icon {
     .stat-item {
         width: 280px;
         text-align: left;
+    }
+
+    .projects-masonry {
+        column-count: 1;
     }
 }
 
@@ -1342,128 +1377,52 @@ i.stat-icon {
 }
 
 
-
-
-
-/* ==========================================
-   Masonry-сетка для существующих zm-card
-   ========================================== */
-
-.projects-masonry {
-    column-count: 3; /* 3 колонки для комфортной ширины карточек с твоими шрифтами */
-    column-gap: 1.5rem;
+/* .................................................... */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    will-change: opacity, transform;
 }
 
-.masonry-item {
-    break-inside: avoid; /* Запрет разрыва карточки между столбцами */
-    margin-bottom: 1.5rem; /* Вертикальный отступ между карточками */
+
+.animate-on-scroll.is-visible {
+    opacity: 1;
+    transform: translateY(0);
 }
 
-/* Контейнер картинки для абсолютного позиционирования плашки "Réalisé" */
-.zm-card-img-wrapper {
+
+/* ........................................................... */
+
+.load-more-container {
     position: relative;
+    margin-top: -80px;
+    padding-top: 100px;
+    padding-bottom: 40px;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.9) 50%, #ffffff 100%);
+    text-align: center;
+}
+
+.btn-load-more {
+    display: inline-block;
+    max-width: 500px;
     width: 100%;
-    overflow: hidden;
+    padding: 14px 24px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 50px;      
+    background-color: #281809; 
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    
 }
 
-/* Накладываемая плашка поверх фото */
-.zm-card-badge {
-    position: absolute;
-    top: 15px;
-    right: 15px;
-    z-index: 2;
+.btn-load-more:hover {
+    opacity: 0.75;    
+    color: #ffffff;
 }
-
-/* Сбрасываем h-100 для Masonry, чтобы карточка сжималась по своему содержимому */
-.masonry-item .zm-card {
-    height: auto !important;
-}
-
-/* Адаптивность колонок */
-@media (max-width: 991.98px) {
-    .projects-masonry {
-        column-count: 2; /* 2 колонки на планшетах */
-    }
-}
-
-@media (max-width: 575.98px) {
-    .projects-masonry {
-        column-count: 1; /* 1 колонка на мобильных */
-    }
-}
-
-
-/* ==========================================
-   Раскрытие текста карточек проектов (5 строк)
-   ========================================== */
-
-/* Скрываем чекбокс управления */
-.projet-toggle-checkbox {
-    display: none;
-}
-
-/* Стили кнопки En savoir plus / Fermer */
-.zm-card-readmore {
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    font-size: 0.9rem;
-    transition: color 0.2s ease;
-}
-
-.zm-card-readmore:hover {
-    text-decoration: underline;
-}
-
-.zm-card-readmore .readmore-collapse {
-    display: none;
-}
-
-
-/* --- МОБИЛЬНЫЕ УСТРОЙСТВА (до 991.98px) --- */
-@media (max-width: 991.98px) {
-    /* Ограничение контейнера текста до 5 строк */
-    .zm-card-text-container {
-        display: -webkit-box;
-        -webkit-line-clamp: 5; /* Ровно 5 строк видимого текста */
-        -webkit-box-orient: vertical;
-        overflow: hidden;
-    }
-
-    /* Когда чекбокс активен (кликнули по En savoir plus) — раскрываем весь текст */
-    .projet-toggle-checkbox:checked + .zm-card .zm-card-text-container {
-        display: block;
-        -webkit-line-clamp: unset;
-        overflow: visible;
-    }
-
-    /* Переключение текста кнопки с "En savoir plus" на "Fermer" */
-    .projet-toggle-checkbox:checked + .zm-card .readmore-expand {
-        display: none;
-    }
-
-    .projet-toggle-checkbox:checked + .zm-card .readmore-collapse {
-        display: inline-block;
-        color: #d86b42;
-    }
-}
-
-
-/* --- ДЕСКТОПЫ (от 992px) --- */
-@media (min-width: 992px) {
-    /* На компьютерах текст виден всегда полностью */
-    .zm-card-text-container {
-        display: block !important;
-        -webkit-line-clamp: unset !important;
-        overflow: visible !important;
-    }
-
-    /* Кнопку "En savoir plus" скрываем на десктопе, так как карточка в Masonry и так открыта */
-    .zm-card-readmore {
-        display: none !important;
-    }
-}
-
 
 
 

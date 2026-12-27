@@ -162,7 +162,7 @@
         </section>
       </div>
 
-      <div class="section-trois px-big py-big">
+      <div class="section-trois px-big py-big animate-on-scroll">
         <section class="row align-items-start">
             <article class="col-12 col-md-4 mb-4 mb-lg-0">                
                 <h2 class="section-title m-0">
@@ -188,7 +188,7 @@
         </section>
       </div>
     
-    <div class="bg-yellow px-big py-big"> <!-- shifres --> 
+    <div class="bg-yellow px-big py-big animate-on-scroll"> <!-- shifres --> 
         <section class="row stats-banner align-items-center justify-content-center">   
             <article class="col-12 col-md-3 mb-5 mb-md-0">
                 <div class="stat-item d-flex align-items-center justify-content-start justify-content-md-center gap-4">
@@ -196,7 +196,7 @@
                         <i class="fa-solid fa-droplet stat-icon"></i>
                     </div>
                     <div class="stat-text">
-                        <span class="stat-number d-block">5</span>
+                        <span class="stat-number d-block" data-target="5">0</span>
                         <span class="stat-label">points d'eau rendus accessibles</span>
                     </div>
                 </div>
@@ -207,7 +207,7 @@
                         <i class="fa-solid fa-sun stat-icon"></i>
                     </div>
                     <div class="stat-text">
-                        <span class="stat-number d-block">23</span>
+                        <span class="stat-number d-block" data-target="23">0</span>
                         <span class="stat-label">projets réalisés</span>
                     </div>
                 </div>
@@ -218,7 +218,7 @@
                         <img src="images/school-bag.svg" alt="school-bag" class="stat-icon">
                     </div>
                     <div class="stat-text">
-                        <span class="stat-number d-block">1350+</span>
+                        <span class="stat-number d-block" data-target="1350">0+</span>
                         <span class="stat-label">kits scolaires distribués</span>
                     </div>
                 </div>
@@ -229,7 +229,7 @@
                         <img src="images/desk.png" alt="school-desk" class="stat-icon">
                     </div>
                     <div class="stat-text">
-                        <span class="stat-number d-block">68</span>
+                        <span class="stat-number d-block" data-target="68">0</span>
                         <span class="stat-label">tables et bancs fabriqués</span>
                     </div>
                 </div>
@@ -237,7 +237,7 @@
         </section>
     </div>
 
-    <div class="px-big py-big">
+    <div class="px-big py-big animate-on-scroll">
       <section class="row justify-content-center text-center">
           <article class="col-12 col-md-8">
               <h2 class="section-title mb-3">Nos projets sur le terrain</h2>
@@ -266,7 +266,7 @@
                 <div class="projects-masonry">
 
                     <!-- Card 1 -->
-                    <div class="masonry-item">
+                    <div class="masonry-item animate-on-scroll">
                         <input type="checkbox" id="projet-toggle-1" class="projet-toggle-checkbox">
                         <div class="zm-card bg-lait rounded-3 shadow-sm">
                             <div class="zm-card-img-wrapper">
@@ -288,7 +288,7 @@
                                 </div>
 
                                 <!-- Кнопка раскрытия/сворачивания -->
-                                <label for="projet-toggle-1" class="zm-card-readmore color-brown fw-bold mt-2">
+                                <label for="projet-toggle-1" class="zm-card-readmore color-brown fw-bold mt-2 d-block d-md-none">
                                     <span class="readmore-expand">En savoir plus <i class="fa-solid fa-chevron-down ms-1"></i></span>
                                     <span class="readmore-collapse">Fermer <i class="fa-solid fa-chevron-up ms-1"></i></span>
                                 </label>
@@ -297,7 +297,7 @@
                     </div>
 
                     <!-- Card 2 -->
-                    <div class="masonry-item">
+                    <div class="masonry-item animate-on-scroll">
                         <input type="checkbox" id="projet-toggle-2" class="projet-toggle-checkbox">
                         <div class="zm-card bg-lait rounded-3 shadow-sm">
                             <div class="zm-card-img-wrapper">
@@ -326,7 +326,7 @@
                                     </p>
                                 </div>
 
-                                <label for="projet-toggle-2" class="zm-card-readmore color-brown fw-bold mt-2">
+                                <label for="projet-toggle-2" class="zm-card-readmore color-brown fw-bold mt-2 d-block d-md-none">
                                     <span class="readmore-expand">En savoir plus <i class="fa-solid fa-chevron-down ms-1"></i></span>
                                     <span class="readmore-collapse">Fermer <i class="fa-solid fa-chevron-up ms-1"></i></span>
                                 </label>
@@ -335,27 +335,52 @@
                     </div>
 
                     <!-- Card 3 -->
-                    <div class="masonry-item">
+                    <div class="masonry-item animate-on-scroll">
                         <input type="checkbox" id="projet-toggle-3" class="projet-toggle-checkbox">
                         <div class="zm-card bg-lait rounded-3 shadow-sm">
                             <div class="zm-card-img-wrapper">
                                 <span class="badge bg-ohra text-uppercase px-3 py-2 rounded-pill small fw-bold zm-card-badge">Réalisé</span>
-                                <img src="images/projet/classe-verte.jpg" class="zm-card-img" alt="Classe verte">
+                                <img src="images/projet/dons-de-jouets.png" class="zm-card-img" alt="projets zazany madagascar">
                             </div>
                             <div class="zm-card-body">
-                                <div class="zm-card-category">Éducation - 2021</div>
-                                <h3 class="zm-card-title">Classe verte : visite du parc botanique et zoologique</h3>
+                                <div class="zm-card-category">Développement local - 2021</div>
+                                <h3 class="zm-card-title">Dons de Jouets à l’école primaire d’Amboditavolo</h3>
                                 
                                 <div class="zm-card-text-container">
                                     <p class="zm-card-text">
-                                        Nous avons accompagné plusieurs classes de l’école primaire d’Anosisoa afin de découvrir le parc de Tsimbazaza dans le cadre d’une classe verte.
+                                        La classe des maternelles de l’école primaire publique Ambalatenina reçoit leurs dons de jouets par Zazany Madagascar. C’est un projet solidaire qui nous tient spécialement à cœur pour le développement cognitif de ces enfants, habitants dans le village d’Ambalatenina, une zone rurale dans le district de Vatomandry.
                                     </p>
                                     <p class="zm-card-text">
-                                        Nous tenons à remercier notre équipe locale pour cette super journée avec les enfants. De beaux souvenirs resteront gravés dans la mémoire des enfants.
+                                        Pourquoi le jouet est-il important dans la vie d’un enfant ? Le jouet est avant tout lié à la construction de l’enfant présent, construction qui aura une incidence sur ce que sera l’adulte qu’il deviendra. Le cheminement de cette construction est long et passe par de nombreuses étapes. La première semaine du jouet est l’occasion de donner un aperçu de six d’entre elle :
+                                        <ul>
+                                            <li>
+                                                Le jouet, support à l’imagination et à la créativité
+                                            </li>
+                                            <li>
+                                                Le jouet, support à l’évasion dans les moments difficiles
+                                            </li>
+                                            <li>
+                                                Le jouet, support à l’apprentissage de la vie en société
+                                            </li>
+                                            <li>
+                                                Le jouet, soutien à l’apprentissage scolaire
+                                            </li>
+                                            <li>
+                                                Le jouet, lien intergénérationnel
+                                            </li>                                            
+                                        </ul>
                                     </p>
+                                    <p class="zm-card-text">
+                                        <i class="fa-solid fa-heart me-1 color-red"></i>
+                                        Un grand merci aux bénévoles locaux dévoués pour que les enfants soient épanouis et heureux de pouvoir jouer à l’école. En effet, ces jouets resteront à l’école afin que les enfants puissent en profiter pendant le temps d’école.
+                                    </p>
+                                    <p class="zm-card-text">
+                                        <i class="fa-solid fa-heart me-1 color-red"></i>
+                                        Nous remercions également nos donateurs sans qui tout cela n’aurait été possible.
+                                    </p>                                    
                                 </div>
 
-                                <label for="projet-toggle-3" class="zm-card-readmore color-brown fw-bold mt-2">
+                                <label for="projet-toggle-3" class="zm-card-readmore color-brown fw-bold mt-2 d-block d-md-none">
                                     <span class="readmore-expand">En savoir plus <i class="fa-solid fa-chevron-down ms-1"></i></span>
                                     <span class="readmore-collapse">Fermer <i class="fa-solid fa-chevron-up ms-1"></i></span>
                                 </label>
@@ -363,107 +388,308 @@
                         </div>
                     </div>
 
-                    <!-- card 4 -->
-                    <div class="masonry-item">
+                    <!-- Card 4 -->
+                    <div class="masonry-item animate-on-scroll">
+                        <input type="checkbox" id="projet-toggle-4" class="projet-toggle-checkbox">
                         <div class="zm-card bg-lait rounded-3 shadow-sm">
                             <div class="zm-card-img-wrapper">
                                 <span class="badge bg-ohra text-uppercase px-3 py-2 rounded-pill small fw-bold zm-card-badge">Réalisé</span>
-                                <img src="images/projet/classe-verte.jpg" class="zm-card-img" alt="Classe verte">
+                                <img src="images/projet/240533854_1056190628459021_4630163038686482710_n.jpg" class="zm-card-img" alt="projets zazany madagascar">
                             </div>
                             <div class="zm-card-body">
-                                <div class="zm-card-category">Éducation - 2021</div>
-                                <h3 class="zm-card-title">Classe verte : visite du parc botanique et zoologique</h3>
-                                <p class="zm-card-text ">
-                                    Nous avons accompagné plusieurs classes de l’école primaire d’Anosisoa afin de découvrir le parc de Tsimbazaza dans le cadre d’une classe verte.
-                                </p>
-                                <p class="zm-card-text ">
-                                    Nous tenons à remercier notre équipe locale pour cette super journée avec les enfants. De beaux souvenirs resteront gravés dans la mémoire des enfants.
-                                </p>
-                                <!-- <a href="contact.html" class="zm-card-link">Découvrir le projet →</a> -->
+                                <div class="zm-card-category">Équipements scolaires - 2021</div>
+                                <h3 class="zm-card-title">Village d’Ambalatenina : distribution de 200 kits scolaires pour la rentrée 2021</h3>
+                                
+                                <div class="zm-card-text-container">
+                                    <p class="zm-card-text">
+                                        C’était avec joie que les villageois, parents, enfants et corps enseignants ont accueilli cette toute première aide pour l’école du village en termes de dons humanitaires.
+                                    </p>
+                                    <p class="zm-card-text">
+                                        En effet, l’école d’Ambalatenina fait partie de ces écoles dans la brousse, oubliée par l’état, par les associations et autres. Elle lutte contre la pauvreté, le manque d’aide tout en se souciant de l’avenir des enfants en les permettant de leur offrir une éducation qui est la base d’un meilleur avenir.
+                                    </p>
+                                    <p class="zm-card-text">
+                                        Nous sommes ravis d’avoir fait leur bonheur par cette distribution de kits scolaires pour la nouvelle année scolaire et espérons les soutenir encore de nombreuses années.
+                                    </p>
+                                    <p class="zm-card-text">
+                                        Cependant, le projet est toujours d’actualités et la campagne toujours en ligne, <a href="https://www.helloasso.com/associations/association-zazany-madagascar" class="lien-histoir">cliquez ici</a>
+                                    </p>                                    
+                                </div>
+
+                                <a href="#" class="zm-card-link">Découvrir le projet →</a>
+
+                                <label for="projet-toggle-4" class="zm-card-readmore color-brown fw-bold mt-2 d-none">
+                                    <span class="readmore-expand">En savoir plus <i class="fa-solid fa-chevron-down ms-1"></i></span>
+                                    <span class="readmore-collapse">Fermer <i class="fa-solid fa-chevron-up ms-1"></i></span>
+                                </label>
                             </div>
                         </div>
                     </div>
 
-                    <!-- card 5 -->
-                    <div class="masonry-item">
+                    <!-- Card 5 -->
+                    <div class="masonry-item animate-on-scroll">
+                        <input type="checkbox" id="projet-toggle-5" class="projet-toggle-checkbox">
                         <div class="zm-card bg-lait rounded-3 shadow-sm">
                             <div class="zm-card-img-wrapper">
                                 <span class="badge bg-ohra text-uppercase px-3 py-2 rounded-pill small fw-bold zm-card-badge">Réalisé</span>
-                                <img src="images/projet/classe-verte.jpg" class="zm-card-img" alt="Classe verte">
+                                <img src="images/projet/273254466_315213370573394_7662761467218480262_n.jpg" class="zm-card-img" alt="projets zazany madagascar">
                             </div>
                             <div class="zm-card-body">
-                                <div class="zm-card-category">Éducation - 2021</div>
-                                <h3 class="zm-card-title">Classe verte : visite du parc botanique et zoologique</h3>
-                                <p class="zm-card-text ">
-                                    Nous avons accompagné plusieurs classes de l’école primaire d’Anosisoa afin de découvrir le parc de Tsimbazaza dans le cadre d’une classe verte.
-                                </p>
-                                <p class="zm-card-text ">
-                                    Nous tenons à remercier notre équipe locale pour cette super journée avec les enfants. De beaux souvenirs resteront gravés dans la mémoire des enfants.
-                                </p>
-                                <!-- <a href="contact.html" class="zm-card-link">Découvrir le projet →</a> -->
+                                <div class="zm-card-category">Santé & Hygiène - 2021</div>
+                                <h3 class="zm-card-title">Réhabilitation de blocs sanitaires – École primaire Anosisoa</h3>
+                                
+                                <div class="zm-card-text-container">
+                                    <p class="zm-card-text">
+                                        Le directeur de l’EPP Anosisoa, Mr Léon nous a fait une demande d’aide pour la réhabilitation des blocs sanitaires pour l’école. La plupart de ces appareils sanitaires sont vieux et abîmés, rendant les enfants malades à cause des odeurs et la pollution qu’ils dégagent. Il y a 4 blocs sanitaires : 2 pour les garçons, 1 pour filles et 1 est une douche.
+                                    </p>
+                                    <p class="zm-card-text">
+                                        Récemment, avec les inondations qu’il y eu dans plusieurs régions de Madagascar, Antananarivo n’y a pas échappé. Il y a eu 26 morts et plusieurs sinistrés. L’école d’Anosisoa a accueilli des sinistrés. Du coup, les sanitaires ont été remplis. Cela a dégradé encore plus les blocs sanitaires.
+                                    </p>                                                                      
+                                </div>
+
+                                <a href="#" class="zm-card-link">Découvrir le projet →</a>
+
+                                <label for="projet-toggle-5" class="zm-card-readmore color-brown fw-bold mt-2 d-none">
+                                    <span class="readmore-expand">En savoir plus <i class="fa-solid fa-chevron-down ms-1"></i></span>
+                                    <span class="readmore-collapse">Fermer <i class="fa-solid fa-chevron-up ms-1"></i></span>
+                                </label>
                             </div>
                         </div>
                     </div>
 
-                    <!-- card 6 -->
-                    <div class="masonry-item">
+                    <!-- Card 6 -->
+                    <div class="masonry-item animate-on-scroll">
+                        <input type="checkbox" id="projet-toggle-6" class="projet-toggle-checkbox">
                         <div class="zm-card bg-lait rounded-3 shadow-sm">
                             <div class="zm-card-img-wrapper">
                                 <span class="badge bg-ohra text-uppercase px-3 py-2 rounded-pill small fw-bold zm-card-badge">Réalisé</span>
-                                <img src="images/projet/classe-verte.jpg" class="zm-card-img" alt="Classe verte">
+                                <img src="images/projet/IMG_2028.jpg" class="zm-card-img" alt="projets zazany madagascar">
                             </div>
                             <div class="zm-card-body">
-                                <div class="zm-card-category">Éducation - 2021</div>
-                                <h3 class="zm-card-title">Classe verte : visite du parc botanique et zoologique</h3>
-                                <p class="zm-card-text ">
-                                    Nous avons accompagné plusieurs classes de l’école primaire d’Anosisoa afin de découvrir le parc de Tsimbazaza dans le cadre d’une classe verte.
-                                </p>
-                                <p class="zm-card-text ">
-                                    Nous tenons à remercier notre équipe locale pour cette super journée avec les enfants. De beaux souvenirs resteront gravés dans la mémoire des enfants.
-                                </p>
-                                <!-- <a href="contact.html" class="zm-card-link">Découvrir le projet →</a> -->
+                                <div class="zm-card-category">Équipements scolaires - 2021</div>
+                                <h3 class="zm-card-title">Distribution de 247 Kits Scolaires pour l’examen CEPE</h3>
+                                
+                                <div class="zm-card-text-container">
+                                    <p class="zm-card-text">
+                                        Pour la 3ème année consécutive, Zazany Madagascar a distribué des Kits Scolaires aux EPP partenaires bénéficiaires de nos actions humanitaires sur le terrain.
+                                    </p>
+                                    <p class="zm-card-text">
+                                        Cette année, 247 Kits Scolaires ont été distribué aux élèves de CM2 qui passent leur examen de CEPE pour le passage en 6ème, ce mardi 6 juillet 2021.
+                                    </p>
+                                    <p class="zm-card-text">
+                                        Une nouvelle école partenaire est rentrée dans notre liste d’écoles pilotes de nos actions humanitaires, l’EPP Ambodimita.
+                                    </p>
+                                    <p class="zm-card-text">
+                                        Nos 3 écoles partenaires ont atteint un taux de réussite extraordinaire pour l’examen de CEPE 2021. Nous sommes ravis de vous partager leur taux de réussite ci-après.
+                                        <ul>
+                                            <li>82,6% de taux de réussite pour l’EPP Mahamasina-Est</li>
+                                            <li>75% de taux de réussite pour l’EPP Ambodimita</li>
+                                            <li>76,96% de taux de réussite pour l’EPP Anosisoa</li>
+                                        </ul>
+                                        Toutes nos félicitations aux élèves et aux corps enseignants pour ces magnifiques résultats et nous souhaitons une très belle aventure aux futurs collègiens au collège.
+                                    </p>                                                                      
+                                </div>
+
+                                <a href="#" class="zm-card-link">Découvrir le projet →</a>
+
+                                <label for="projet-toggle-6" class="zm-card-readmore color-brown fw-bold mt-2 d-none">
+                                    <span class="readmore-expand">En savoir plus <i class="fa-solid fa-chevron-down ms-1"></i></span>
+                                    <span class="readmore-collapse">Fermer <i class="fa-solid fa-chevron-up ms-1"></i></span>
+                                </label>
                             </div>
                         </div>
                     </div>
 
-                    <!-- card 71 -->
-                    <div class="masonry-item">
+                    <!-- Card 7 -->
+                    <div class="masonry-item animate-on-scroll">
+                        <input type="checkbox" id="projet-toggle-7" class="projet-toggle-checkbox">
                         <div class="zm-card bg-lait rounded-3 shadow-sm">
                             <div class="zm-card-img-wrapper">
                                 <span class="badge bg-ohra text-uppercase px-3 py-2 rounded-pill small fw-bold zm-card-badge">Réalisé</span>
-                                <img src="images/projet/classe-verte.jpg" class="zm-card-img" alt="Classe verte">
+                                <img src="images/projet/tables_blancs_epp_anosisoa_zazany_madagascar1.jpg" class="zm-card-img" alt="projets zazany madagascar">
                             </div>
                             <div class="zm-card-body">
-                                <div class="zm-card-category">Éducation - 2021</div>
-                                <h3 class="zm-card-title">Classe verte : visite du parc botanique et zoologique</h3>
-                                <p class="zm-card-text ">
-                                    Nous avons accompagné plusieurs classes de l’école primaire d’Anosisoa afin de découvrir le parc de Tsimbazaza dans le cadre d’une classe verte.
-                                </p>
-                                <p class="zm-card-text ">
-                                    Nous tenons à remercier notre équipe locale pour cette super journée avec les enfants. De beaux souvenirs resteront gravés dans la mémoire des enfants.
-                                </p>
-                                <!-- <a href="contact.html" class="zm-card-link">Découvrir le projet →</a> -->
+                                <div class="zm-card-category">Éducation - 2020</div>
+                                <h3 class="zm-card-title">Des tables et bancs pour mieux étudier</h3>
+                                
+                                <div class="zm-card-text-container">
+                                    <p class="zm-card-text">
+                                        Il était temps qu’ils soient équipés de tables/bancs… Certains élèves de l’EPP Anosisoa sont contraints de faire école au ras du sol par manque d’équipements en termes de tables et bancs.
+                                    </p>
+                                    <p class="zm-card-text">
+                                        Les tables et bancs pour équiper l’école publique Anosisoa Ambohimanarina tant attendues ont été livrées fin mai 2020. Les élèves, les parents ainsi que le corps enseignant sont heureux d’avoir reçu ces tables/bancs et remercient chaleureusement les donateurs
+                                    </p>
+                                    <p class="zm-card-text">
+                                        Pour concrétiser ce projet d’acquisition de nouvelles tables/bancs, nous avons reçu un soutien financier de la part du CSE Dassault Aviation envers qui nous sommes très reconnaissants.
+                                    </p>
+                                    <p class="zm-card-text">
+                                        Nous avons suivi l’avancement des travaux depuis l’entrepôt du menuisier jusqu’à la livraison à l’école.
+                                    </p>                                                                      
+                                </div>
+
+                                <a href="#" class="zm-card-link">Plus de photos →</a>
+
+                                <label for="projet-toggle-7" class="zm-card-readmore color-brown fw-bold mt-2 d-none">
+                                    <span class="readmore-expand">En savoir plus <i class="fa-solid fa-chevron-down ms-1"></i></span>
+                                    <span class="readmore-collapse">Fermer <i class="fa-solid fa-chevron-up ms-1"></i></span>
+                                </label>
                             </div>
                         </div>
                     </div>
 
-                    <!-- card 8 -->
-                    <div class="masonry-item">
+                    <!-- Card 8 -->
+                    <div class="masonry-item animate-on-scroll">
+                        <input type="checkbox" id="projet-toggle-8" class="projet-toggle-checkbox">
                         <div class="zm-card bg-lait rounded-3 shadow-sm">
                             <div class="zm-card-img-wrapper">
                                 <span class="badge bg-ohra text-uppercase px-3 py-2 rounded-pill small fw-bold zm-card-badge">Réalisé</span>
-                                <img src="images/projet/classe-verte.jpg" class="zm-card-img" alt="Classe verte">
+                                <img src="images/projet/lutte_contre_la_famine_sud_de_madagascar_7.png" class="zm-card-img" alt="projets zazany madagascar">
                             </div>
                             <div class="zm-card-body">
-                                <div class="zm-card-category">Éducation - 2021</div>
-                                <h3 class="zm-card-title">Classe verte : visite du parc botanique et zoologique</h3>
-                                <p class="zm-card-text ">
-                                    Nous avons accompagné plusieurs classes de l’école primaire d’Anosisoa afin de découvrir le parc de Tsimbazaza dans le cadre d’une classe verte.
-                                </p>
-                                <p class="zm-card-text ">
-                                    Nous tenons à remercier notre équipe locale pour cette super journée avec les enfants. De beaux souvenirs resteront gravés dans la mémoire des enfants.
-                                </p>
-                                <!-- <a href="contact.html" class="zm-card-link">Découvrir le projet →</a> -->
+                                <div class="zm-card-category">Alimentation - 2020</div>
+                                <h3 class="zm-card-title">Lutte contre la famine dans le Grand Sud de Madagascar</h3>
+                                
+                                <div class="zm-card-text-container">
+                                    <p class="zm-card-text">
+                                        L’association Zazany Madagascar a contribué à aider ces familles vulnérables dans leur lutte contre l’insécurité alimentaire.
+                                    </p>
+                                    <p class="zm-card-text">
+                                        Pour cela, nous avons lancé il y a quelques temps l’OPÉRATION LUTTE CONTRE LE KERE « famine » dans le Sud de Madagascar. Cette campagne a permis une collecte considérable pour pouvoir réaliser notre projet de lutte contre la famine dans le Sud de Madagascar. 
+                                    </p>                                                                                                         
+                                </div>
+
+                                <a href="#" class="zm-card-link">Découvrir le projet →</a>
+
+                                <label for="projet-toggle-8" class="zm-card-readmore color-brown fw-bold mt-2 d-none">
+                                    <span class="readmore-expand">En savoir plus <i class="fa-solid fa-chevron-down ms-1"></i></span>
+                                    <span class="readmore-collapse">Fermer <i class="fa-solid fa-chevron-up ms-1"></i></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 9 -->
+                    <div class="masonry-item animate-on-scroll">
+                        <input type="checkbox" id="projet-toggle-9" class="projet-toggle-checkbox">
+                        <div class="zm-card bg-lait rounded-3 shadow-sm">
+                            <div class="zm-card-img-wrapper">
+                                <span class="badge bg-ohra text-uppercase px-3 py-2 rounded-pill small fw-bold zm-card-badge">Réalisé</span>
+                                <img src="images/projet/94624583_2200264420118958_6417107394253291520_o.jpg" class="zm-card-img" alt="projets zazany madagascar">
+                            </div>
+                            <div class="zm-card-body">
+                                <div class="zm-card-category">Santé & Hygiène - 2020</div>
+                                <h3 class="zm-card-title">Urgence COVID-19 Madagascar</h3>
+                                
+                                <div class="zm-card-text-container">
+                                    <p class="zm-card-text">
+                                        Alors que le monde entier vit une crise sanitaire sans précédent, en confinement pour éviter la propagation du coronavirus, nous pensons à vous ainsi qu’à votre famille.
+                                    </p>
+                                    <p class="zm-card-text">
+                                        Nous sommes également inquiets pour les enfants malgaches vulnérables et leurs familles que nous soutenons à Madagascar. Leurs situations déjà alarmantes sont encore plus critiques avec cette pandémie. Ils n’y sont pas préparés… 
+                                    </p>                                                                                                         
+                                </div>
+
+                                <a href="#" class="zm-card-link">Découvrir le projet →</a>
+
+                                <label for="projet-toggle-9" class="zm-card-readmore color-brown fw-bold mt-2 d-none">
+                                    <span class="readmore-expand">En savoir plus <i class="fa-solid fa-chevron-down ms-1"></i></span>
+                                    <span class="readmore-collapse">Fermer <i class="fa-solid fa-chevron-up ms-1"></i></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 10 -->
+                    <div class="masonry-item animate-on-scroll">
+                        <input type="checkbox" id="projet-toggle-10" class="projet-toggle-checkbox">
+                        <div class="zm-card bg-lait rounded-3 shadow-sm">
+                            <div class="zm-card-img-wrapper">
+                                <span class="badge bg-ohra text-uppercase px-3 py-2 rounded-pill small fw-bold zm-card-badge">Réalisé</span>
+                                <img src="images/projet/118652289_757565235029935_2257965612188227208_n.jpg" class="zm-card-img" alt="projets zazany madagascar">
+                            </div>
+                            <div class="zm-card-body">
+                                <div class="zm-card-category">Équipements scolaires - 2020</div>
+                                <h3 class="zm-card-title">Distribution de 150 kits scolares en 2020</h3>
+                                
+                                <div class="zm-card-text-container">
+                                    <p class="zm-card-text">
+                                        Comme chaque, nous faisons une distribution de 150 Kits Scolaires au sein des EPP Anosisoa et Mahamasina-Est pour les élèves de CM2 passant leur diplôme de CEPE.
+                                    </p>
+                                    <p class="zm-card-text">
+                                        La particularité de cette distribution est l’ajout dans leur kit, un masque, un savon. Offrir un kit scolaire à un enfant pauvre est notre de l’encourager à rester dans le circuit du système scolaire pour qu’il ait l’assurance que nous le soutenons et l’accompagnerons à devenir un adulte autonome.
+                                    </p>                                                                                                         
+                                </div>
+
+                                <!-- <a href="#" class="zm-card-link">Découvrir le projet →</a> -->
+
+                                <label for="projet-toggle-10" class="zm-card-readmore color-brown fw-bold mt-2 d-block d-md-none">
+                                    <span class="readmore-expand">En savoir plus <i class="fa-solid fa-chevron-down ms-1"></i></span>
+                                    <span class="readmore-collapse">Fermer <i class="fa-solid fa-chevron-up ms-1"></i></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 11 -->
+                    <div class="masonry-item animate-on-scroll">
+                        <input type="checkbox" id="projet-toggle-11" class="projet-toggle-checkbox">
+                        <div class="zm-card bg-lait rounded-3 shadow-sm">
+                            <div class="zm-card-img-wrapper">
+                                <span class="badge bg-ohra text-uppercase px-3 py-2 rounded-pill small fw-bold zm-card-badge">Réalisé</span>
+                                <img src="images/projet/IMG_2792.jpg" class="zm-card-img" alt="projets zazany madagascar">
+                            </div>
+                            <div class="zm-card-body">
+                                <div class="zm-card-category">Alimentation - 2020</div>
+                                <h3 class="zm-card-title">Un jardin-potager scolaire pour se nourrir sainement</h3>
+                                
+                                <div class="zm-card-text-container">
+                                    <p class="zm-card-text">
+                                        Nous avons contribué à l’amélioration et la croissance du Jardin-Potager Scolaire de  l’Ecole Primaire Publique (EPP) Mahamasina Est.
+                                    </p>
+                                    <p class="zm-card-text">
+                                        Ce projet consiste pour les élèves d’apprendre à cultiver, récolter et préparer des produits de saison nutritifs, dans le cadre éducatif de la salle de classe, du jardin, de la cuisine ainsi que la cantine de l’école.
+                                    </p>  
+                                    <p class="zm-card-text">
+                                        L’expérience promût le bien-être environnemental, social et physique de la communauté scolaire, et aide à mieux comprendre comment le capital naturel soutient notre existence et présente une importante place dans notre évolution.
+                                    </p>                                                                                                                                           
+                                </div>
+
+                                <a href="#" class="zm-card-link">Découvrir le projet →</a>
+
+                                <label for="projet-toggle-11" class="zm-card-readmore color-brown fw-bold mt-2 d-none">
+                                    <span class="readmore-expand">En savoir plus <i class="fa-solid fa-chevron-down ms-1"></i></span>
+                                    <span class="readmore-collapse">Fermer <i class="fa-solid fa-chevron-up ms-1"></i></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 12 -->
+                    <div class="masonry-item animate-on-scroll">
+                        <input type="checkbox" id="projet-toggle-12" class="projet-toggle-checkbox">
+                        <div class="zm-card bg-lait rounded-3 shadow-sm">
+                            <div class="zm-card-img-wrapper">
+                                <span class="badge bg-ohra text-uppercase px-3 py-2 rounded-pill small fw-bold zm-card-badge">Réalisé</span>
+                                <img src="images/projet/78791753_2028089287336473_3052322502945538048_o.jpg" class="zm-card-img" alt="projets zazany madagascar">
+                            </div>
+                            <div class="zm-card-body">
+                                <div class="zm-card-category">Éducation - 2020</div>
+                                <h3 class="zm-card-title">La malnutrition à Madagascar : Sensibilisation</h3>
+                                
+                                <div class="zm-card-text-container">
+                                    <p class="zm-card-text">
+                                        Il est important de sensibiliser les élèves, la population, à la malnutrition infantile qui existe à Madagascar. Certaine région, telle que la région du Sud, est beaucoup plus touchée par ce phénomène plus que dans les régions haut plateau.
+                                    </p>
+                                    <p class="zm-card-text">
+                                        Un concours des écoles nationales dont le thème est « La Lutte contre la malnutrition » a été organisé par PAM (Programme Alimentaire Mondial), dans lequel les élèves des écoles EPP Anosisoa et Mahamasina Est ont participé.
+                                    </p>
+                                </div>
+
+                                <a href="#" class="zm-card-link">Découvrir le projet →</a>
+
+                                <label for="projet-toggle-12" class="zm-card-readmore color-brown fw-bold mt-2 d-none">
+                                    <span class="readmore-expand">En savoir plus <i class="fa-solid fa-chevron-down ms-1"></i></span>
+                                    <span class="readmore-collapse">Fermer <i class="fa-solid fa-chevron-up ms-1"></i></span>
+                                </label>
                             </div>
                         </div>
                     </div>
@@ -472,7 +698,7 @@
         </section>
     </div>
 
-    <div class="bg-lait px-big py-5"> <!-- texts + boutons -->
+    <div class="bg-lait px-big py-5 animate-on-scroll"> <!-- texts + boutons -->
         <section class="row justify-content-center">
             <article class="col-12 col-lg-10">
                 <h3 class="fw-bold mb-5 text-start color-brown">Nous avons plus que jamais besoin de vous pour améliorer la vie des enfants démunis de Madagascar</h3>
@@ -599,5 +825,7 @@
     <!-- Bootstrap 5 JS Bundle -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/header-scroll.js"></script>
+    <script src="js/shifres.js"></script>
+    <script src="js/animate-on-scroll.js"></script>
 </body>
 </html>
